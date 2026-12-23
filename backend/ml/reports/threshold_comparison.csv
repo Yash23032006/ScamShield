@@ -1,6 +1,0 @@
-threshold,accuracy,precision,recall,f1_score,true_negatives,false_positives,false_negatives,true_positives
-0.5,63.0,58.02,94.0,71.76,16,34,3,47
-0.55,67.0,61.04,94.0,74.02,20,30,3,47
-0.6,72.0,65.28,94.0,77.05,25,25,3,47
-0.65,75.0,68.66,92.0,78.63,29,21,4,46
-0.7,78.0,75.0,84.0,79.25,36,14,8,42
