@@ -1,0 +1,129 @@
+
+from pathlib import Path
+from urllib.parse import urlsplit, parse_qs
+import cv2
+from PIL import Image, UnidentifiedImageError
+
+
+MAX_IMAGE_PIXELS = 20_000_000
+
+
+def analyze_qr_image(image_path: str) -> dict:
+    path = Path(image_path)
+
+    if not path.exists() or not path.is_file():
+        raise ValueError("QR code image not found.")
+
+    # Validate image format and dimensions before OpenCV processing.
+    try:
+        with Image.open(path) as image:
+            if image.format not in ("PNG", "JPEG"):
+                raise ValueError("Only PNG and JPEG images are supported.")
+
+            width, height = image.size
+
+            if width <= 0 or height <= 0:
+                raise ValueError("Invalid image dimensions.")
+
+            if width * height > MAX_IMAGE_PIXELS:
+                raise ValueError("Image dimensions are too large.")
+
+            image.verify()
+
+    except ValueError:
+        raise
+    except (UnidentifiedImageError, OSError, Image.DecompressionBombError):
+        raise ValueError("Invalid or corrupted image file.")
+
+    # Decode QR code.
+    image = cv2.imread(str(path))
+
+    if image is None:
+        raise ValueError("Unable to read the uploaded image.")
+
+    detector = cv2.QRCodeDetector()
+    decoded_text, points, _ = detector.detectAndDecode(image)
+
+    if not decoded_text:
+        raise ValueError("No readable QR code found in the image.")
+
+    result = {
+        "decoded_content": decoded_text,
+        "content_type": "text",
+        "risk_score": 0,
+        "risk_level": "Low",
+        "indicators": [],
+        "recommendation": (
+            "No configured warning patterns detected. "
+            "Verify the recipient before making a payment."
+        )
+    }
+
+    content = decoded_text.strip()
+    lower_content = content.lower()
+
+    # Analyze web URLs.
+    if lower_content.startswith(("http://", "https://")):
+        from backend.services.url_analyzer import analyze_url
+
+        url_result = analyze_url(content)
+
+        result["content_type"] = "url"
+        result["risk_score"] = url_result["risk_score"]
+        result["risk_level"] = url_result["risk_level"]
+        result["indicators"] = url_result["indicators"]
+        result["recommendation"] = url_result["recommendation"]
+
+    # Analyze UPI payment information.
+    elif lower_content.startswith("upi://"):
+        result["content_type"] = "upi_payment"
+
+        try:
+            parsed = urlsplit(content)
+            params = parse_qs(parsed.query, keep_blank_values=True)
+
+            payee = params.get("pa", [""])[0].strip()
+            amount = params.get("am", [""])[0].strip()
+
+            if parsed.netloc.lower() != "pay" or not payee:
+                raise ValueError("Invalid UPI payment details.")
+
+            if "@" not in payee or any(char.isspace() for char in payee):
+                raise ValueError("Invalid UPI payee address.")
+
+            if amount:
+                try:
+                    if float(amount) <= 0:
+                        raise ValueError()
+                except ValueError:
+                    raise ValueError("Invalid UPI payment amount.")
+
+            result["indicators"].append(
+                "UPI payment request detected. Verify the payee name and amount."
+            )
+            result["recommendation"] = (
+                "Check the recipient and amount in your UPI application "
+                "before authorizing payment."
+            )
+
+        except ValueError:
+            result["risk_score"] = 50
+            result["risk_level"] = "Medium"
+            result["indicators"].append(
+                "UPI payment URI contains missing or invalid payment details."
+            )
+            result["recommendation"] = (
+                "Do not proceed until you independently verify the payment details."
+            )
+
+    # Handle plain text and unsupported QR content.
+    else:
+        result["content_type"] = "text"
+        result["indicators"].append(
+            "QR code contains plain text or an unsupported format."
+        )
+        result["recommendation"] = (
+            "Do not share sensitive information based only on QR instructions."
+        )
+
+    return result

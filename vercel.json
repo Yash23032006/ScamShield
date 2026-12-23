@@ -1,0 +1,9 @@
+
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "main.py": {
+      "excludeFiles": "{venv/**,.venv/**,tests/**,backend/ml/backups/**,**/__pycache__/**,**/*.pyc,**/*.backup,**/*_backup*/**}"
+    }
+  }
+}
