@@ -49,3 +49,4 @@ limits==5.8.0
 deprecated==3.0.1
 wrapt==2.5.2
 regex==2026.12.10
+psycopg[binary]
