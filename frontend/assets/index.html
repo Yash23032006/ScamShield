@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamShield | Financial Scam Prevention</title>
+    <link rel="stylesheet" href="/frontend/assets/css/style.css">
+</head>
+
+<body>
+
+    <main class="auth-container">
+
+        <section class="brand-panel">
+            <div class="brand">
+                <div class="brand-icon">🛡️</div>
+                <h1>ScamShield</h1>
+            </div>
+
+            <p class="tagline">Your Digital Financial Guardian</p>
+
+            <h2>Stay Ahead of<br>Financial Scams.</h2>
+
+            <p class="description">
+                AI-powered protection against phishing,
+                fraudulent messages and suspicious payments.
+            </p>
+
+            <div class="security-info">
+                <span>✓ AI-Powered Detection</span>
+                <span>✓ Real-Time Risk Analysis</span>
+                <span>✓ Secure User Authentication</span>
+            </div>
+
+            <p class="footer-text">
+                Intelligent Security. Safer Transactions.
+            </p>
+        </section>
+
+
+        <section class="form-panel">
+
+            <div class="form-card">
+
+                <div class="form-heading">
+                    <span class="status-dot"></span>
+                    <span>SECURE ACCESS PORTAL</span>
+                </div>
+
+                <h2 id="form-title">Welcome Back</h2>
+
+                <p id="form-subtitle">
+                    Login to access your security dashboard.
+                </p>
+
+
+                <div class="tabs">
+                    <button
+                        id="login-tab"
+                        class="tab active"
+                        type="button">
+                        Login
+                    </button>
+
+                    <button
+                        id="register-tab"
+                        class="tab"
+                        type="button">
+                        Register
+                    </button>
+                </div>
+
+
+                <form id="auth-form">
+
+                    <div id="name-group" class="form-group hidden">
+                        <label for="full_name">Full Name</label>
+                        <input
+                            type="text"
+                            id="full_name"
+                            placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                        id="submit-btn">
+                        Login Securely →
+                    </button>
+
+                </form>
+
+                <p id="message" class="message"></p>
+
+                <p class="privacy-note">
+                    🔒 Your account is protected with secure
+                    authentication.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="/frontend/assets/js/auth.js"></script>
+
+</body>
+</html>

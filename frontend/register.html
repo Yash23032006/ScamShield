@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080e1b">
+    <title>ScamShield | Create Account</title>
+    <link rel="icon" type="image/svg+xml" href="/frontend/assets/images/favicon.svg">
+    <link rel="stylesheet" href="/frontend/assets/css/style.css">
+</head>
+<body data-page="register">
+
+<main class="auth-container">
+
+    <section class="brand-panel">
+        <div class="brand">
+            <div class="brand-icon">🛡️</div>
+            <h1>ScamShield</h1>
+        </div>
+
+        <p class="tagline">Your Digital Financial Guardian</p>
+
+        <h2>Secure Your<br>Digital Future.</h2>
+
+        <p class="description">
+            Create your account and start protecting
+            yourself against financial scams with AI-powered detection.
+        </p>
+
+        <div class="security-info">
+            <span>✓ AI-Powered Scam Detection</span>
+            <span>✓ Phishing URL Analysis</span>
+            <span>✓ QR Code Security Checks</span>
+        </div>
+
+        <p class="footer-text">
+            Intelligent Security. Safer Transactions.
+        </p>
+    </section>
+
+    <section class="form-panel">
+        <div class="form-card">
+
+            <div class="form-heading">
+                <span class="status-dot"></span>
+                CREATE SECURE ACCOUNT
+            </div>
+
+            <h2 id="form-title">Create Your Account</h2>
+
+            <p id="form-subtitle">
+                Register to start protecting your digital finances.
+            </p>
+
+            <form id="auth-form">
+
+                <div class="form-group">
+                    <label for="full_name">Full Name</label>
+                    <input
+                        type="text"
+                        id="full_name"
+                        name="full_name"
+                        placeholder="Enter your full name"
+                        autocomplete="name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create your password"
+                        autocomplete="new-password"
+                        required>
+                </div>
+
+                <button
+                    type="submit"
+                    class="submit-btn"
+                    id="submit-btn">
+                    Create Account →
+                </button>
+
+            </form>
+
+            <p id="message" class="message" aria-live="polite"></p>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="/frontend/index.html">Login here</a>
+            </p>
+
+            <p class="privacy-note">
+                🔒 Your account is protected with secure authentication.
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+<script src="/frontend/assets/js/navigation.js"></script>
+<script src="/frontend/assets/js/auth.js"></script>
+</body>
+</html>

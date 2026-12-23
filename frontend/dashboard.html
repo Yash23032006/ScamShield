@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamShield | Security Dashboard</title>
+    <link rel="icon" type="image/svg+xml" href="/frontend/assets/images/favicon.svg">
+    <link rel="stylesheet" href="/frontend/assets/css/dashboard.css">
+</head>
+<body data-page="dashboard">
+
+<div class="app-layout">
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <span class="brand-shield">🛡️</span>
+            <div>
+                <h2>ScamShield</h2>
+                <small>FINTECH SECURITY</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <a class="nav-link active" href="/frontend/dashboard.html">▦ &nbsp; Overview</a>
+        <a class="nav-link" href="/frontend/url-scanner.html">🔗 &nbsp; URL Scanner</a>
+        <a class="nav-link" href="/frontend/message-scanner.html">💬 &nbsp; Message Scanner</a>
+        <a class="nav-link" href="/frontend/qr-scanner.html">📷 &nbsp; QR Scanner</a>
+        <a class="nav-link" href="/frontend/transaction-scanner.html">
+    💳 &nbsp; Transaction Analysis
+        </a>
+
+        <div class="sidebar-bottom">
+            <div class="secure-status">
+                <span class="online-dot"></span> System Online
+            </div>
+            <button id="logout-btn" class="logout-btn">↪ &nbsp; Logout</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">FINANCIAL SECURITY / OVERVIEW</p>
+                <h1>Security Dashboard</h1>
+                <p class="subtitle">Monitor your scam detection activity and financial safety.</p>
+            </div>
+            <div class="topbar-status">
+                <span class="online-dot"></span> Protected Session
+            </div>
+        </header>
+
+        <section id="overview">
+            <div class="section-heading">
+                <div>
+                    <h2>Security Overview</h2>
+                    <p>Your personal scan statistics</p>
+                </div>
+                <button id="refresh-btn" class="refresh-btn">↻ Refresh Data</button>
+            </div>
+
+            <div id="error-message" class="error-message hidden"></div>
+
+            <div class="stats-grid">
+                <article class="stat-card">
+                    <div class="stat-top"><span>Total Scans</span><span class="stat-icon cyan">⌕</span></div>
+                    <h3 id="total-scans">—</h3>
+                    <p>All analyses performed</p>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top"><span>High Risk</span><span class="stat-icon red">!</span></div>
+                    <h3 id="high-scans">—</h3>
+                    <p>Potentially dangerous scans</p>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top"><span>Medium Risk</span><span class="stat-icon orange">⚠</span></div>
+                    <h3 id="medium-scans">—</h3>
+                    <p>Scans requiring caution</p>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-top"><span>Low Risk</span><span class="stat-icon green">✓</span></div>
+                    <h3 id="low-scans">—</h3>
+                    <p>Lower-risk scans</p>
+                </article>
+            </div>
+
+            <div class="content-grid">
+                <article class="panel risk-panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h2>Risk Distribution</h2>
+                            <p>Percentage of your analyzed scans</p>
+                        </div>
+                    </div>
+
+                    <div class="chart-layout">
+                        <div id="risk-chart" class="risk-chart">
+                            <div class="chart-center">
+                                <strong id="chart-total">0</strong>
+                                <span>Total Scans</span>
+                            </div>
+                        </div>
+
+                        <div class="chart-legend">
+                            <div><span class="legend-dot red-bg"></span> High <strong id="high-percent">0%</strong></div>
+                            <div><span class="legend-dot orange-bg"></span> Medium <strong id="medium-percent">0%</strong></div>
+                            <div><span class="legend-dot green-bg"></span> Low <strong id="low-percent">0%</strong></div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="panel safety-panel">
+                    <div class="safety-icon">🛡️</div>
+                    <h2>Stay Alert. Stay Protected.</h2>
+                    <p>Always verify payment requests independently. Never share your OTP, UPI PIN or banking password.</p>
+                    <div class="safety-footer">
+                        <span class="online-dot"></span> ScamShield Detection Services
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="panel unified-risk-panel" id="unified-risk-section">
+            <div class="panel-heading">
+                <div>
+                    <h2>Unified Fraud Risk Assessment</h2>
+                    <p>Combine your completed scans into one overall risk assessment.</p>
+                </div>
+            </div>
+
+            <div id="unified-scan-count">
+                No completed scans available.
+            </div>
+
+            <button
+                type="button"
+                id="generate-unified-risk"
+                class="refresh-btn"
+                disabled
+            >
+                Generate Unified Risk Score
+            </button>
+
+            <div
+                id="unified-risk-error"
+                class="error-message hidden"
+                role="alert"
+            ></div>
+
+            <div id="unified-risk-result" class="hidden">
+
+                <div class="unified-score-card">
+                    <p>OVERALL FRAUD RISK SCORE</p>
+
+                    <h2>
+                        <span id="unified-risk-score">—</span>/100
+                    </h2>
+
+                    <h3 id="unified-risk-level">—</h3>
+
+                    <p id="unified-risk-recommendation"></p>
+                </div>
+
+                <div class="unified-module-section">
+                    <h3>Modules Analyzed</h3>
+                    <ul id="unified-modules"></ul>
+                </div>
+
+                <div class="unified-module-section">
+                    <h3>Module Scores</h3>
+                    <ul id="unified-module-scores"></ul>
+                </div>
+
+                <div class="unified-module-section">
+                    <h3>Detected Risk Indicators</h3>
+                    <ul id="unified-indicators"></ul>
+                </div>
+
+                <p id="unified-saved-id"></p>
+
+                <p class="unified-disclaimer">
+                    This is a prototype risk assessment, not a guarantee
+                    that content is safe or fraudulent.
+                </p>
+            </div>
+        </section>
+
+        <section class="panel activity-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Recent Scan Activity</h2>
+                    <p>Your latest financial security analyses</p>
+                </div>
+                <span class="activity-count" id="activity-count">0 records</span>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>SCAN TYPE</th>
+                            <th>SCAM CATEGORY</th>
+                            <th>RISK SCORE</th>
+                            <th>RISK LEVEL</th>
+                            <th>DATE & TIME</th>
+                        </tr>
+                    </thead>
+                    <tbody id="activity-body">
+                        <tr><td colspan="5" class="empty-state">Loading scan history...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer class="page-footer">
+            ScamShield Financial Scam Prevention Assistant
+            <span>Risk scores are indicative assessments, not guarantees.</span>
+        </footer>
+    </main>
+</div>
+
+<script src="/frontend/assets/js/navigation.js"></script>
+<script src="/frontend/assets/js/scan-result-store.js"></script>
+<script src="/frontend/assets/js/dashboard.js"></script>
+<script src="/frontend/assets/js/unified-risk.js"></script>
+</body>
+</html>

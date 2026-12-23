@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScamShield | Multilingual Human Review</title>
+
+    <link rel="icon" type="image/svg+xml"
+          href="/frontend/assets/images/favicon.svg">
+
+    <link rel="stylesheet"
+          href="/frontend/assets/css/dashboard.css">
+
+    <link rel="stylesheet"
+          href="/frontend/assets/css/multilingual-review.css">
+</head>
+
+<body data-page="multilingual-review">
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <span class="brand-shield">🛡️</span>
+            <div>
+                <h2>ScamShield</h2>
+                <small>FINTECH SECURITY</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <a class="nav-link"
+           href="/frontend/dashboard.html">▦ &nbsp; Overview</a>
+
+        <a class="nav-link"
+           href="/frontend/url-scanner.html">🔗 &nbsp; URL Scanner</a>
+
+        <a class="nav-link"
+           href="/frontend/message-scanner.html">💬 &nbsp; Message Scanner</a>
+
+        <a class="nav-link"
+           href="/frontend/qr-scanner.html">📷 &nbsp; QR Scanner</a>
+
+        <div class="nav-label">DATASET MANAGEMENT</div>
+
+        <a class="nav-link active"
+           href="/frontend/multilingual-review.html">
+            🌐 &nbsp; Multilingual Review
+        </a>
+
+        <div class="sidebar-bottom">
+
+            <div class="secure-status">
+                <span class="online-dot"></span>
+                System Online
+            </div>
+
+            <button id="logout-btn" class="logout-btn">
+                ↪ &nbsp; Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                <p class="eyebrow">
+                    DATASET MANAGEMENT / HUMAN VALIDATION
+                </p>
+
+                <h1>Multilingual Human Review</h1>
+
+                <p class="subtitle">
+                    Review synthetic financial scam messages and validate
+                    their labels before dataset preparation.
+                </p>
+            </div>
+
+            <div class="topbar-status">
+                <span class="online-dot"></span>
+                Reviewer Workspace
+            </div>
+
+        </header>
+
+
+        <!-- ACCESS ERROR -->
+
+        <section id="review-access-error"
+                 class="review-alert hidden"
+                 role="alert">
+        </section>
+
+
+        <!-- GENERAL STATUS -->
+
+        <section id="review-status"
+                 class="review-alert hidden"
+                 role="status">
+        </section>
+
+
+        <!-- REVIEW STATISTICS -->
+
+        <section class="review-stats-grid">
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Total Messages</span>
+                    <span class="stat-icon cyan">▤</span>
+                </div>
+
+                <h3 id="review-total">—</h3>
+                <p>Messages in review dataset</p>
+            </article>
+
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Pending Review</span>
+                    <span class="stat-icon orange">◷</span>
+                </div>
+
+                <h3 id="review-pending">—</h3>
+                <p>Waiting for human validation</p>
+            </article>
+
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Approved</span>
+                    <span class="stat-icon green">✓</span>
+                </div>
+
+                <h3 id="review-approved">—</h3>
+                <p>Validated messages</p>
+            </article>
+
+
+            <article class="stat-card">
+                <div class="stat-top">
+                    <span>Rejected</span>
+                    <span class="stat-icon red">✕</span>
+                </div>
+
+                <h3 id="review-rejected">—</h3>
+                <p>Excluded from training candidates</p>
+            </article>
+
+        </section>
+
+
+        <!-- REVIEW WORKSPACE -->
+
+        <section class="panel review-workspace">
+
+            <div class="panel-heading">
+
+                <div>
+                    <h2>Message Review Queue</h2>
+
+                    <p>
+                        Inspect each message and make an independent
+                        human-labeling decision.
+                    </p>
+                </div>
+
+                <button id="review-refresh-btn"
+                        class="refresh-btn">
+                    ↻ Refresh
+                </button>
+
+            </div>
+
+
+            <!-- FILTERS -->
+
+            <div class="review-filters">
+
+                <div class="filter-group">
+
+                    <label for="review-language">
+                        Language
+                    </label>
+
+                    <select id="review-language">
+                        <option value="">All Languages</option>
+                        <option value="en">English</option>
+                        <option value="hi">Hindi</option>
+                        <option value="hinglish">Hinglish</option>
+                        <option value="bn_en">Bengali-English</option>
+                        <option value="mr_en">Marathi-English</option>
+                        <option value="ta_en">Tamil-English</option>
+                        <option value="te_en">Telugu-English</option>
+                    </select>
+
+                </div>
+
+
+                <div class="filter-group">
+
+                    <label for="review-filter-status">
+                        Review Status
+                    </label>
+
+                    <select id="review-filter-status">
+                        <option value="pending">Pending</option>
+                        <option value="approved">Approved</option>
+                        <option value="rejected">Rejected</option>
+                        <option value="all">All Messages</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- MESSAGE CARD -->
+
+            <article id="review-message-card"
+                     class="review-message-card">
+
+                <div class="review-loading">
+                    Loading review messages...
+                </div>
+
+            </article>
+
+
+            <!-- PAGINATION -->
+
+            <div class="review-pagination">
+
+                <button id="review-previous-btn"
+                        class="secondary-btn"
+                        disabled>
+                    ← Previous
+                </button>
+
+                <span id="review-page-info">
+                    Page 0 of 0
+                </span>
+
+                <button id="review-next-btn"
+                        class="secondary-btn"
+                        disabled>
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- REVIEW GUIDELINES -->
+
+        <section class="panel review-guidelines">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Human Review Guidelines</h2>
+                    <p>Apply consistent labeling criteria.</p>
+                </div>
+            </div>
+
+            <div class="guidelines-grid">
+
+                <div>
+                    <span class="guideline-icon scam-icon">!</span>
+
+                    <h3>Scam</h3>
+
+                    <p>
+                        Select when the message contains fraudulent
+                        intent, impersonation, credential theft,
+                        suspicious payment requests or deceptive claims.
+                    </p>
+                </div>
+
+
+                <div>
+                    <span class="guideline-icon legitimate-icon">✓</span>
+
+                    <h3>Legitimate</h3>
+
+                    <p>
+                        Select when the message does not demonstrate
+                        fraudulent intent and its content supports
+                        a legitimate classification.
+                    </p>
+                </div>
+
+
+                <div>
+                    <span class="guideline-icon rejected-icon">✕</span>
+
+                    <h3>Reject</h3>
+
+                    <p>
+                        Select when the record is unusable, ambiguous,
+                        malformed or unsuitable for reliable labeling.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="review-warning">
+                Important: These records are synthetic dataset examples.
+                Human approval is a labeling decision, not proof of
+                real-world scam detection accuracy.
+            </p>
+
+        </section>
+
+
+        <footer class="page-footer">
+
+            ScamShield Financial Scam Prevention Assistant
+
+            <span>
+                Human-reviewed labels must be validated before model training.
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="/frontend/assets/js/navigation.js"></script>
+
+<script src="/frontend/assets/js/multilingual-review.js"></script>
+
+</body>
+</html>

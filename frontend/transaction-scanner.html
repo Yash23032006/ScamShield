@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamShield | Transaction Analysis</title>
+
+    <link rel="icon" type="image/svg+xml"
+          href="/frontend/assets/images/favicon.svg">
+
+    <link rel="stylesheet"
+          href="/frontend/assets/css/dashboard.css">
+
+    <style>
+
+/* =========================================
+   TRANSACTION SCANNER - FIXED LAYOUT
+========================================= */
+
+#transaction-form {
+    width: 100%;
+    margin-top: 25px;
+}
+
+#transaction-form .transaction-form {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 22px 24px !important;
+    width: 100% !important;
+    align-items: start !important;
+}
+
+#transaction-form .transaction-field {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 8px !important;
+}
+
+#transaction-form .transaction-field label {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    line-height: 1.5 !important;
+    color: #cbd5e1 !important;
+}
+
+#transaction-form .transaction-field input,
+#transaction-form .transaction-field textarea {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    height: 46px;
+    padding: 12px 14px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    background: #0d1428 !important;
+    color: #f8fafc !important;
+    border: 1px solid #354361 !important;
+    border-radius: 9px !important;
+    font-family: Arial, sans-serif !important;
+    font-size: 14px !important;
+}
+
+#transaction-form .transaction-field textarea {
+    height: 120px !important;
+    min-height: 120px !important;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+#transaction-form .transaction-field.full-width {
+    grid-column: 1 / -1 !important;
+}
+
+#transaction-submit {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    margin-top: 22px !important;
+    min-height: 44px;
+    padding: 12px 24px !important;
+    font-size: 14px !important;
+    cursor: pointer;
+}
+
+/* Transaction result layout */
+
+#transaction-result .transaction-result-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+    margin: 22px 0 !important;
+}
+
+#transaction-result .transaction-result-grid > div {
+    padding: 18px !important;
+    background: rgba(139, 92, 246, 0.09);
+    border: 1px solid #354361;
+    border-radius: 10px;
+    min-width: 0;
+}
+
+#transaction-result .transaction-details {
+    margin-top: 20px;
+}
+
+#transaction-result .transaction-details h4 {
+    margin: 18px 0 6px;
+    color: #c4b5fd;
+}
+
+#transaction-result .transaction-details p {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+#transaction-result .transaction-details ul {
+    padding-left: 22px;
+    line-height: 1.8;
+}
+
+#transaction-result .transaction-disclaimer {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #354361;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+/* Responsive layout */
+
+@media (max-width: 800px) {
+    #transaction-form .transaction-form {
+        grid-template-columns: 1fr !important;
+    }
+
+    #transaction-form .transaction-field.full-width {
+        grid-column: auto !important;
+    }
+
+    #transaction-result .transaction-result-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+    </style>
+</head>
+
+<body data-page="transaction-scanner">
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+
+        <div class="sidebar-brand">
+            <span class="brand-shield">🛡️</span>
+            <div>
+                <h2>ScamShield</h2>
+                <small>FINTECH SECURITY</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <a class="nav-link" href="/frontend/dashboard.html">
+            ▦ &nbsp; Overview
+        </a>
+
+        <a class="nav-link" href="/frontend/url-scanner.html">
+            🔗 &nbsp; URL Scanner
+        </a>
+
+        <a class="nav-link" href="/frontend/message-scanner.html">
+            💬 &nbsp; Message Scanner
+        </a>
+
+        <a class="nav-link" href="/frontend/qr-scanner.html">
+            📷 &nbsp; QR Scanner
+        </a>
+
+        <a class="nav-link active"
+           href="/frontend/transaction-scanner.html">
+            💳 &nbsp; Transaction Analysis
+        </a>
+       
+
+        <div class="sidebar-bottom">
+            <div class="secure-status">
+                <span class="online-dot"></span> System Online
+            </div>
+
+            <button id="logout-btn" class="logout-btn">
+                ↪ &nbsp; Logout
+            </button>
+        </div>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">FINANCIAL SECURITY / TRANSACTION ANALYSIS</p>
+
+                <h1>Suspicious Transaction Analysis</h1>
+
+                <p class="subtitle">
+                    Analyze transaction details for suspicious payment
+                    instructions and potential fraud indicators.
+                </p>
+            </div>
+
+            <div class="topbar-status">
+                <span class="online-dot"></span> Protected Session
+            </div>
+        </header>
+
+        <section class="panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>💳 Analyze a Transaction</h2>
+                    <p>Enter the recipient and payment details below.</p>
+                </div>
+            </div>
+
+            <form id="transaction-form">
+
+                <div class="transaction-form">
+
+                    <div class="transaction-field">
+                        <label for="recipient-upi">
+                            Recipient UPI ID
+                        </label>
+
+                        <input
+                            type="text"
+                            id="recipient-upi"
+                            maxlength="320"
+                            placeholder="example@okaxis"
+                            required
+                        >
+                    </div>
+
+                    <div class="transaction-field">
+                        <label for="recipient-name">
+                            Recipient Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="recipient-name"
+                            maxlength="100"
+                            placeholder="Enter recipient name"
+                        >
+                    </div>
+
+                    <div class="transaction-field">
+                        <label for="transaction-amount">
+                            Transaction Amount (INR)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="transaction-amount"
+                            min="0.01"
+                            max="9999999999.99"
+                            step="0.01"
+                            placeholder="Enter amount"
+                            required
+                        >
+                    </div>
+
+                    <div class="transaction-field">
+                        <label for="transaction-purpose">
+                            Payment Purpose
+                        </label>
+
+                        <input
+                            type="text"
+                            id="transaction-purpose"
+                            maxlength="200"
+                            placeholder="e.g. Shopping, advance payment"
+                        >
+                    </div>
+
+                    <div class="transaction-field full-width">
+                        <label for="payment-message">
+                            Payment Message / Instructions
+                        </label>
+
+                        <textarea
+                            id="payment-message"
+                            maxlength="1000"
+                            placeholder="Paste any suspicious payment instructions here..."
+                        ></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" id="transaction-submit">
+                    Analyze Transaction
+                </button>
+
+            </form>
+
+            <div
+                id="transaction-status"
+                class="qr-scan-message hidden"
+                role="status"
+                aria-live="polite">
+            </div>
+
+        </section>
+
+        <section
+            id="transaction-result"
+            class="panel hidden"
+            aria-live="polite">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Transaction Analysis Result</h2>
+                    <p>Risk assessment of the submitted payment details.</p>
+                </div>
+            </div>
+
+            <div class="transaction-result-grid">
+
+                <div>
+                    <span>Risk Score</span>
+                    <h2>
+                        <strong id="transaction-risk-score">—</strong>/100
+                    </h2>
+                </div>
+
+                <div>
+                    <span>Risk Level</span>
+                    <h2 id="transaction-risk-level">—</h2>
+                </div>
+
+                <div>
+                    <span>Amount</span>
+                    <h2 id="transaction-result-amount">—</h2>
+                </div>
+
+            </div>
+
+            <div class="transaction-details">
+
+                <h4>Recipient UPI ID</h4>
+                <p id="transaction-result-upi">—</p>
+
+                <h4>Recipient Name</h4>
+                <p id="transaction-result-name">—</p>
+
+                <h4>Payment Purpose</h4>
+                <p id="transaction-result-purpose">—</p>
+
+                <h4>Detection Indicators</h4>
+                <ul id="transaction-indicators"></ul>
+
+                <h4>Safety Recommendation</h4>
+                <p id="transaction-recommendation">—</p>
+
+                <p class="transaction-disclaimer">
+                    This is a prototype risk assessment. It does not
+                    verify the identity or fraud history of a recipient
+                    and does not guarantee that a transaction is safe.
+                </p>
+
+            </div>
+
+        </section>
+
+        <footer class="page-footer">
+            ScamShield Financial Scam Prevention Assistant
+            <span>Risk scores are indicative assessments, not guarantees.</span>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="/frontend/assets/js/navigation.js"></script>
+<script src="/frontend/assets/js/scan-result-store.js"></script>
+<script src="/frontend/assets/js/transaction-scanner.js"></script>
+
+</body>
+</html>

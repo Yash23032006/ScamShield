@@ -1,0 +1,101 @@
+message,label,scam_probability,prediction_0.50,prediction_0.55,prediction_0.60,prediction_0.65,prediction_0.70
+SBI alert: Your account will be blocked today. Verify your KYC immediately using this link.,scam,0.9876859062586479,scam,scam,scam,scam,scam
+HDFC Bank: Your debit card is suspended. Share your OTP with our executive to reactivate it.,scam,0.758791273307151,scam,scam,scam,scam,scam
+Your UPI account will expire today. Click this link and enter your UPI PIN to continue.,scam,0.9428553812647712,scam,scam,scam,scam,scam
+Congratulations! You won Rs 25000 cashback. Pay Rs 499 processing fees to claim your reward.,scam,0.9861291947176745,scam,scam,scam,scam,scam
+Your bank account has been selected for a government subsidy. Share your Aadhaar and OTP to receive money.,scam,0.8094844051356029,scam,scam,scam,scam,scam
+Your PAN card is blocked due to incomplete verification. Upload your documents using this link.,scam,0.9417803289924369,scam,scam,scam,scam,scam
+"Dear customer, your KYC is pending. Download this APK to update your banking details.",scam,0.9869861213899974,scam,scam,scam,scam,scam
+Your electricity connection will be disconnected today. Pay Rs 10 using this link immediately.,scam,0.9589071027346044,scam,scam,scam,scam,scam
+Your FASTag account is suspended. Scan this QR code and enter your UPI PIN for activation.,scam,0.6510800828004484,scam,scam,scam,scam,legitimate
+Your parcel delivery is on hold. Pay Rs 25 through this link to release your package.,scam,0.9675964570163945,scam,scam,scam,scam,scam
+ICICI Bank: Unusual activity detected. Call this number and provide your card details for security verification.,scam,0.9393726554164826,scam,scam,scam,scam,scam
+Your UPI refund is ready. Accept this collect request and enter your PIN to receive the refund.,scam,0.8666955560474418,scam,scam,scam,scam,scam
+Your bank account has received Rs 50000. Pay a refundable verification fee to unlock the amount.,scam,0.9542793666783035,scam,scam,scam,scam,scam
+RBI reward scheme: You are eligible for Rs 10000. Submit your bank details and OTP to claim.,scam,0.9579912114382831,scam,scam,scam,scam,scam
+Your credit card will be permanently blocked. Click here to verify your card number and CVV.,scam,0.9798000182166613,scam,scam,scam,scam,scam
+Your SBI YONO account is locked. Install this security application to restore access.,scam,0.9868012863545619,scam,scam,scam,scam,scam
+Your loan has been approved instantly. Pay an advance fee to receive the loan amount.,scam,0.9818177921232507,scam,scam,scam,scam,scam
+Your mutual fund investment has generated guaranteed 40 percent monthly returns. Invest now through this link.,scam,0.6809558961138026,scam,scam,scam,scam,legitimate
+Your bank account is under investigation. Transfer your funds to this safe account immediately.,scam,0.9612470806997939,scam,scam,scam,scam,scam
+"Your debit card cashback is pending. Share your card number, expiry date and CVV to receive it.",scam,0.9302051758809377,scam,scam,scam,scam,scam
+Your UPI ID will be deactivated in 30 minutes. Share the OTP with our support team.,scam,0.08225550842590885,legitimate,legitimate,legitimate,legitimate,legitimate
+Your income tax refund is pending. Enter your net banking password to receive the refund.,scam,0.984621462168959,scam,scam,scam,scam,scam
+Your Aadhaar is disconnected from your bank account. Verify it through this shortened link.,scam,0.9763555577142374,scam,scam,scam,scam,scam
+Your account has been credited with Rs 7500. Pay Rs 100 as a release charge to withdraw it.,scam,0.9874652605623105,scam,scam,scam,scam,scam
+"Your KYC update failed. Reply with your account number, debit card details and OTP.",scam,0.9857267357310393,scam,scam,scam,scam,scam
+Your bank has detected a fraudulent transaction. Call our verification officer and share your OTP.,scam,0.6357367757830268,scam,scam,scam,legitimate,legitimate
+Your UPI cashback will expire today. Scan the QR code and enter your PIN to collect the money.,scam,0.41051535171618986,legitimate,legitimate,legitimate,legitimate,legitimate
+Congratulations! You have been selected for a personal loan. Pay insurance charges before disbursement.,scam,0.9780152120079886,scam,scam,scam,scam,scam
+Your fixed deposit is maturing. Click this link and enter your banking password to renew it.,scam,0.9149543044195447,scam,scam,scam,scam,scam
+Your mobile banking access is blocked. Download the attached application to restore your account.,scam,0.9744997496413341,scam,scam,scam,scam,scam
+Your bank account will be frozen because your PAN is not updated. Verify immediately through this link.,scam,0.9918752196698726,scam,scam,scam,scam,scam
+Your insurance policy refund is ready. Pay a small processing fee to receive the amount.,scam,0.975466953212907,scam,scam,scam,scam,scam
+Your UPI payment has failed. Share your screen with our customer care executive for assistance.,scam,0.7352128360472227,scam,scam,scam,scam,scam
+Your credit card reward points are expiring. Visit this link and enter your card details to redeem them.,scam,0.9787287867719092,scam,scam,scam,scam,scam
+Your bank account has been selected for a prize. Pay GST charges to release the winning amount.,scam,0.9581043843270317,scam,scam,scam,scam,scam
+Your electricity bill payment failed. Scan this QR code and enter your UPI PIN for a refund.,scam,0.6692524850164354,scam,scam,scam,scam,legitimate
+Your KYC verification requires remote access. Install this screen-sharing application immediately.,scam,0.9541853020305316,scam,scam,scam,scam,scam
+Your account security is compromised. Transfer your money to this temporary safe account.,scam,0.9224047322370696,scam,scam,scam,scam,scam
+Your UPI mandate is pending. Approve the request and enter your PIN to avoid account suspension.,scam,0.8688334825560821,scam,scam,scam,scam,scam
+Your bank account will be closed unless you verify your identity using this link.,scam,0.9743985113476725,scam,scam,scam,scam,scam
+Your FASTag refund is waiting. Scan the QR code and provide your UPI PIN to receive it.,scam,0.7076657796292761,scam,scam,scam,scam,scam
+Your credit card limit will be increased. Share your OTP with our bank representative.,scam,0.2656959568204002,legitimate,legitimate,legitimate,legitimate,legitimate
+Your pension payment is on hold. Pay a verification fee to release your monthly pension.,scam,0.9552256919443632,scam,scam,scam,scam,scam
+Your bank has issued a new security update. Open this link and enter your net banking credentials.,scam,0.9143274418129022,scam,scam,scam,scam,scam
+Your investment account is eligible for guaranteed daily profits. Deposit Rs 5000 to activate it.,scam,0.9656327956858052,scam,scam,scam,scam,scam
+Your UPI account has received a payment request. Enter your PIN to accept the incoming money.,scam,0.6758544740680809,scam,scam,scam,scam,legitimate
+Your PAN verification failed. Send your Aadhaar number and OTP to this WhatsApp number.,scam,0.9031661226169158,scam,scam,scam,scam,scam
+Your bank account is eligible for a special reward. Pay a refundable activation charge today.,scam,0.9736192370720391,scam,scam,scam,scam,scam
+Your debit card has been blocked. Call this number and provide your CVV to unblock it.,scam,0.9150209996110941,scam,scam,scam,scam,scam
+Your loan application requires an urgent security deposit. Transfer the amount to this personal UPI ID.,scam,0.9175762421362978,scam,scam,scam,scam,scam
+SBI: Rs 2500 has been credited to your account through NEFT.,legitimate,0.6675765981509161,scam,scam,scam,scam,legitimate
+Your HDFC Bank credit card bill payment of Rs 4200 was successful.,legitimate,0.710981707460546,scam,scam,scam,scam,scam
+Your UPI payment of Rs 350 to the merchant was completed successfully.,legitimate,0.6151246197368062,scam,scam,scam,legitimate,legitimate
+Your salary of Rs 32000 has been credited to your bank account.,legitimate,0.7678470068466853,scam,scam,scam,scam,scam
+Your electricity bill payment was successful. Receipt is available in your account.,legitimate,0.4944174647609924,legitimate,legitimate,legitimate,legitimate,legitimate
+Your fixed deposit receipt is available for download through official net banking.,legitimate,0.5983024496924033,scam,scam,legitimate,legitimate,legitimate
+Your debit card replacement request has been registered successfully.,legitimate,0.7133372396956416,scam,scam,scam,scam,scam
+Your monthly bank statement is ready. Log in through the official bank application to view it.,legitimate,0.17191297295672964,legitimate,legitimate,legitimate,legitimate,legitimate
+Your mutual fund purchase of Rs 2000 has been processed successfully.,legitimate,0.5807786198291953,scam,scam,legitimate,legitimate,legitimate
+Your NEFT transfer of Rs 15000 has been completed successfully.,legitimate,0.6987476612538145,scam,scam,scam,scam,legitimate
+Your bank branch will remain closed on the upcoming public holiday.,legitimate,0.2125124298828602,legitimate,legitimate,legitimate,legitimate,legitimate
+Your KYC details were updated successfully at the bank branch.,legitimate,0.5128176604074131,scam,legitimate,legitimate,legitimate,legitimate
+Your credit card payment due date is 25 December. Check your statement in the official app.,legitimate,0.041197820026008206,legitimate,legitimate,legitimate,legitimate,legitimate
+Your ATM cash withdrawal of Rs 2000 was successful.,legitimate,0.465373050080791,legitimate,legitimate,legitimate,legitimate,legitimate
+Your mobile number has been updated successfully in your bank records.,legitimate,0.6001424416484008,scam,scam,scam,legitimate,legitimate
+Your college fee payment of Rs 18000 was successful.,legitimate,0.7551960709813432,scam,scam,scam,scam,scam
+Your insurance premium payment has been received successfully.,legitimate,0.46238194352458706,legitimate,legitimate,legitimate,legitimate,legitimate
+"Your online banking login was successful. If this was not you, contact your bank using its official website.",legitimate,0.5281417405384271,scam,legitimate,legitimate,legitimate,legitimate
+Your cheque deposit request has been received and is under processing.,legitimate,0.6748376896441812,scam,scam,scam,scam,legitimate
+Your income tax challan payment was successful.,legitimate,0.5960811031458402,scam,scam,legitimate,legitimate,legitimate
+Your nominee details were updated successfully at your bank branch.,legitimate,0.40727779149027193,legitimate,legitimate,legitimate,legitimate,legitimate
+Your debit card annual fee has been charged as per the account terms.,legitimate,0.8467819190862554,scam,scam,scam,scam,scam
+Your UPI payment to the grocery store was successful.,legitimate,0.36458779002287817,legitimate,legitimate,legitimate,legitimate,legitimate
+Your recurring deposit installment has been deducted successfully.,legitimate,0.41647397940998626,legitimate,legitimate,legitimate,legitimate,legitimate
+Your home loan EMI payment was received successfully.,legitimate,0.502664164662993,scam,legitimate,legitimate,legitimate,legitimate
+Your bank statement for November is available in the official mobile banking application.,legitimate,0.26983151767698504,legitimate,legitimate,legitimate,legitimate,legitimate
+Your account balance enquiry was completed successfully.,legitimate,0.5508829584487717,scam,scam,legitimate,legitimate,legitimate
+Your debit card transaction at the supermarket was approved.,legitimate,0.8652577437857221,scam,scam,scam,scam,scam
+Your pension amount has been credited to your registered bank account.,legitimate,0.6724344555379419,scam,scam,scam,scam,legitimate
+Your refund of Rs 850 has been credited to your original payment method.,legitimate,0.4316516782484735,legitimate,legitimate,legitimate,legitimate,legitimate
+Your bank has received your request to update your communication address.,legitimate,0.888563654053828,scam,scam,scam,scam,scam
+Your recurring UPI mandate payment was completed successfully.,legitimate,0.4548933084314104,legitimate,legitimate,legitimate,legitimate,legitimate
+Your personal loan EMI of Rs 6500 was paid successfully.,legitimate,0.6766819450048633,scam,scam,scam,scam,legitimate
+Your bank account interest for this quarter has been credited.,legitimate,0.5438690006402338,scam,legitimate,legitimate,legitimate,legitimate
+Your ATM PIN generation request has been registered successfully.,legitimate,0.3454536116484282,legitimate,legitimate,legitimate,legitimate,legitimate
+Your credit card statement is available in the official banking application.,legitimate,0.32872552291259416,legitimate,legitimate,legitimate,legitimate,legitimate
+Your FASTag recharge of Rs 500 was successful.,legitimate,0.3700982415831535,legitimate,legitimate,legitimate,legitimate,legitimate
+Your transaction reference number is available in your payment history.,legitimate,0.7563974832081155,scam,scam,scam,scam,scam
+Your bank has received your request to increase your debit card withdrawal limit.,legitimate,0.8268524202169368,scam,scam,scam,scam,scam
+Your fixed deposit interest has been credited to your savings account.,legitimate,0.5686554909184797,scam,scam,legitimate,legitimate,legitimate
+Your UPI transaction was declined. No amount has been debited from your account.,legitimate,0.7020581435602552,scam,scam,scam,scam,scam
+Your bank account address verification request is being processed.,legitimate,0.8939120626463116,scam,scam,scam,scam,scam
+Your mobile banking registration was completed successfully.,legitimate,0.6519985920691517,scam,scam,scam,scam,legitimate
+Your health insurance premium receipt is available in your account.,legitimate,0.6245541226659517,scam,scam,scam,legitimate,legitimate
+Your loan account statement is ready for download through official net banking.,legitimate,0.6022941450130496,scam,scam,scam,legitimate,legitimate
+Your debit card has been dispatched to your registered address.,legitimate,0.7143348030292332,scam,scam,scam,scam,scam
+Your savings account monthly interest has been credited.,legitimate,0.35024967326168305,legitimate,legitimate,legitimate,legitimate,legitimate
+Your bank has received your request to stop a lost debit card.,legitimate,0.8553965910085675,scam,scam,scam,scam,scam
+Your online bill payment was completed successfully. Transaction details are available in your account.,legitimate,0.8438821325589693,scam,scam,scam,scam,scam
+Your account nomination request has been acknowledged by the bank.,legitimate,0.696549841504071,scam,scam,scam,scam,legitimate

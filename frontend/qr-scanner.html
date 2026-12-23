@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamShield | QR Code Scam Scanner</title>
+    <link rel="icon" type="image/svg+xml" href="/frontend/assets/images/favicon.svg">
+    <link rel="stylesheet" href="/frontend/assets/css/dashboard.css">
+</head>
+
+<body data-page="qr-scanner">
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <span class="brand-shield">🛡️</span>
+            <div>
+                <h2>ScamShield</h2>
+                <small>FINTECH SECURITY</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <a class="nav-link" href="/frontend/dashboard.html">▦ &nbsp; Overview</a>
+        <a class="nav-link" href="/frontend/url-scanner.html">🔗 &nbsp; URL Scanner</a>
+        <a class="nav-link" href="/frontend/message-scanner.html">💬 &nbsp; Message Scanner</a>
+        <a class="nav-link active" href="/frontend/qr-scanner.html">📷 &nbsp; QR Scanner</a>
+        <a class="nav-link" href="/frontend/transaction-scanner.html">💳 &nbsp; Transaction Analysis</a>
+
+        <div class="sidebar-bottom">
+            <div class="secure-status">
+                <span class="online-dot"></span> System Online
+            </div>
+            <button id="logout-btn" class="logout-btn">↪ &nbsp; Logout</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">FINANCIAL SECURITY / QR ANALYSIS</p>
+                <h1>QR Code Scam Scanner</h1>
+                <p class="subtitle">
+                    Scan QR images to identify suspicious links, payment details and unsafe content.
+                </p>
+            </div>
+
+            <div class="topbar-status">
+                <span class="online-dot"></span> Protected Session
+            </div>
+        </header>
+
+        <section class="panel qr-scanner-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>📷 Analyze QR Code</h2>
+                    <p>Upload a QR code image to inspect its decoded content and security risk.</p>
+                </div>
+            </div>
+
+            <form id="qr-scan-form">
+
+                <div class="qr-upload-area">
+                    <label for="qr-file">Select QR Code Image</label>
+
+                    <input
+                        type="file"
+                        id="qr-file"
+                        name="file"
+                        accept=".png,.jpg,.jpeg,image/png,image/jpeg"
+                        required
+                    >
+
+                    <p>Supported formats: PNG and JPEG. Maximum file size: 5 MB.</p>
+                    <p id="qr-file-name">No image selected.</p>
+                </div>
+
+                <button type="submit" id="qr-scan-btn">
+                    Analyze QR Code
+                </button>
+
+            </form>
+
+            <div id="qr-scan-message" class="qr-scan-message hidden" role="status"></div>
+
+        </section>
+
+        <section id="qr-result" class="panel qr-result hidden" aria-live="polite">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>QR Analysis Result</h2>
+                    <p>Security assessment of the uploaded QR code.</p>
+                </div>
+            </div>
+
+            <div class="qr-result-grid">
+
+                <div>
+                    <span>Risk Score</span>
+                    <h2><strong id="qr-risk-score">—</strong>/100</h2>
+                </div>
+
+                <div>
+                    <span>Risk Level</span>
+                    <h2 id="qr-risk-level">—</h2>
+                </div>
+
+                <div>
+                    <span>Content Type</span>
+                    <h2 id="qr-content-type">—</h2>
+                </div>
+
+            </div>
+
+            <div class="qr-result-details">
+
+                <h4>Decoded QR Content</h4>
+                <p id="qr-decoded-content">—</p>
+
+                <h4>Detection Indicators</h4>
+                <ul id="qr-indicators">
+                    <li>No indicators available.</li>
+                </ul>
+
+                <h4>Safety Recommendation</h4>
+                <p id="qr-recommendation">—</p>
+
+            </div>
+
+        </section>
+
+        <footer class="page-footer">
+            ScamShield Financial Scam Prevention Assistant
+            <span>Risk scores are indicative assessments, not guarantees.</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="/frontend/assets/js/navigation.js"></script>
+<script src="/frontend/assets/js/scan-result-store.js"></script>
+<script src="/frontend/assets/js/qr-scanner.js"></script>
+
+</body>
+</html>

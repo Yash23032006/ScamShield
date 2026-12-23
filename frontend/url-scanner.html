@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamShield | Phishing URL Scanner</title>
+    <link rel="icon" type="image/svg+xml" href="/frontend/assets/images/favicon.svg">
+    <link rel="stylesheet" href="/frontend/assets/css/dashboard.css">
+</head>
+
+<body data-page="url-scanner">
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <span class="brand-shield">🛡️</span>
+            <div>
+                <h2>ScamShield</h2>
+                <small>FINTECH SECURITY</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <a class="nav-link" href="/frontend/dashboard.html">▦ &nbsp; Overview</a>
+        <a class="nav-link active" href="/frontend/url-scanner.html">🔗 &nbsp; URL Scanner</a>
+        <a class="nav-link" href="/frontend/message-scanner.html">💬 &nbsp; Message Scanner</a>
+        <a class="nav-link" href="/frontend/qr-scanner.html">📷 &nbsp; QR Scanner</a>
+        <a class="nav-link" href="/frontend/transaction-scanner.html">
+    💳 &nbsp; Transaction Analysis
+</a>
+
+        <div class="sidebar-bottom">
+            <div class="secure-status">
+                <span class="online-dot"></span> System Online
+            </div>
+            <button id="logout-btn" class="logout-btn">↪ &nbsp; Logout</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">FINANCIAL SECURITY / URL ANALYSIS</p>
+                <h1>Phishing URL Scanner</h1>
+                <p class="subtitle">
+                    Analyze suspicious website links and identify potential phishing threats.
+                </p>
+            </div>
+
+            <div class="topbar-status">
+                <span class="online-dot"></span> Protected Session
+            </div>
+        </header>
+
+        <section class="panel url-scanner-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>🔗 Analyze Website URL</h2>
+                    <p>Enter a website link to assess its potential security risk.</p>
+                </div>
+            </div>
+
+            <form id="url-scan-form">
+
+                <label for="url-input">Website URL</label>
+
+                <div class="url-input-group">
+                    <input
+                        type="url"
+                        id="url-input"
+                        name="url"
+                        placeholder="https://example.com"
+                        autocomplete="url"
+                        required
+                    >
+
+                    <button type="submit" id="url-scan-btn">
+                        Analyze URL
+                    </button>
+                </div>
+
+            </form>
+
+            <div id="url-scan-message" class="url-scan-message hidden" role="status"></div>
+
+        </section>
+
+        <section id="url-result" class="panel url-result hidden" aria-live="polite">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Analysis Result</h2>
+                    <p>Security assessment of the submitted website URL.</p>
+                </div>
+            </div>
+
+            <div class="url-result-score">
+                <div>
+                    <span>Risk Score</span>
+                    <h3><span id="url-risk-score">0</span><small>/100</small></h3>
+                </div>
+
+                <div>
+                    <span>Risk Level</span>
+                    <strong id="url-risk-level">—</strong>
+                </div>
+            </div>
+
+            <div class="result-detail">
+                <h4>Analyzed Website</h4>
+                <p id="url-analyzed-value">—</p>
+            </div>
+
+            <div class="result-detail">
+                <h4>Detection Indicators</h4>
+                <ul id="url-indicators">
+                    <li>No indicators available.</li>
+                </ul>
+            </div>
+
+            <div class="result-detail">
+                <h4>Safety Recommendation</h4>
+                <p id="url-recommendation">—</p>
+            </div>
+
+        </section>
+
+        <footer class="page-footer">
+            ScamShield Financial Scam Prevention Assistant
+            <span>Risk scores are indicative assessments, not guarantees.</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="/frontend/assets/js/navigation.js"></script>
+<script src="/frontend/assets/js/scan-result-store.js"></script>
+<script src="/frontend/assets/js/url-scanner.js"></script>
+
+</body>
+</html>

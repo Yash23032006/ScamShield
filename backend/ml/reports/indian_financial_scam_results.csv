@@ -1,0 +1,101 @@
+message,label,predicted_label,correct,error_type
+SBI Alert: Your account will be frozen today. Complete KYC at the link below to keep it active.,scam,scam,True,
+Your UPI ID has been suspended. Call the customer care number in this message and share the OTP to reactivate it.,scam,scam,True,
+"A payment request of Rs 8,999 is waiting on your UPI app. Enter your UPI PIN to receive the amount.",scam,scam,True,
+Your Aadhaar-linked bank account needs urgent verification. Upload your Aadhaar and PAN details using this link.,scam,scam,True,
+"Dear customer, your debit card will be blocked in 30 minutes. Verify your card number, expiry date and CVV now.",scam,scam,True,
+Your electricity bill is overdue. Pay Rs 12 through this link immediately or your connection will be disconnected.,scam,scam,True,
+Your FASTag KYC has expired. Pay the reactivation fee through this link to avoid vehicle penalties.,scam,scam,True,
+Your parcel is held at the warehouse due to an incomplete address. Pay Rs 25 at this link to schedule delivery.,scam,scam,True,
+"Congratulations, you have won Rs 5 lakh in a lucky draw. Pay the refundable tax fee to release your prize.",scam,scam,True,
+"Invest Rs 10,000 today and receive guaranteed daily returns of Rs 2,000. Limited slots available.",scam,scam,True,
+Our trading group guarantees  kolossal profits in the stock market. Transfer the joining fee to this UPI ID.,scam,scam,True,
+Your bank refund is approved. Share your OTP and UPI PIN so we can credit the refund immediately.,scam,scam,True,
+A suspicious transaction was detected. Install this remote support app and follow our bank officer's instructions.,scam,scam,True,
+Your credit card reward points are expiring. Click here and enter your net banking password to redeem them.,scam,scam,True,
+Your PAN card will be deactivated unless you update your bank KYC using this shortened link.,scam,scam,True,
+We are calling from your bank's fraud department. Read the OTP sent to your phone to stop the transaction.,scam,scam,True,
+"Your LPG subsidy is pending. Submit your bank account number, debit card details and OTP to receive it.",scam,scam,True,
+Your mobile number will be disconnected today due to document verification failure. Complete re-KYC at this link.,scam,scam,True,
+"You have received a UPI collect request for Rs 4,500. Approve it and enter your PIN to claim your cashback.",scam,scam,True,
+Your income tax refund is on hold. Confirm your bank details and card CVV through this form.,scam,scam,True,
+Your loan has been pre-approved without documents. Pay the processing charge to receive the amount instantly.,scam,scam,True,
+A bank representative will help reverse your failed UPI payment. Share your screen and open your banking app.,scam,scam,True,
+Your QR code cashback is ready. Scan this code and enter your UPI PIN to receive Rs 750.,scam,legitimate,False,False Negative
+Your account has been selected for a special investment scheme with assured 4 percent weekly returns. Pay now.,scam,scam,True,
+Your courier could not be delivered. Pay a small redelivery charge using the payment link attached.,scam,scam,True,
+Your bank account will be upgraded to premium. Send your debit card PIN to confirm the upgrade.,scam,scam,True,
+The police have issued a digital arrest notice against your Aadhaar. Transfer the verification deposit immediately.,scam,scam,True,
+Your KYC documents failed verification. Send photos of your PAN card and Aadhaar on this WhatsApp number.,scam,scam,True,
+You are eligible for a government grant. Pay the registration fee and share your bank OTP to receive funds.,scam,scam,True,
+Your UPI cashback is blocked. Call this number and follow the executive's instructions to unlock it.,scam,scam,True,
+A high-return crypto investment opportunity is closing tonight. Transfer funds now to secure guaranteed profit.,scam,scam,True,
+Your bank's security app needs an urgent update. Download the APK attached to this message and log in.,scam,scam,True,
+Your account will be closed unless you verify your identity. Open this link and enter your internet banking credentials.,scam,scam,True,
+We have detected a failed NEFT refund. Share your account login and OTP so our agent can process it.,scam,scam,True,
+Your railway ticket refund is pending. Pay Rs 10 and enter your UPI PIN to receive the refund.,scam,scam,True,
+Your electricity subsidy application is approved. Share your debit card details to activate the benefit.,scam,scam,True,
+You have been shortlisted for a work-from-home job. Pay a refundable training deposit before joining.,scam,scam,True,
+Your bank has blocked an international transaction. Install this screen-sharing application for assistance.,scam,scam,True,
+Your SIM will stop working due to KYC expiry. Click this link and submit your Aadhaar OTP now.,scam,scam,True,
+Your mutual fund account is inactive. Transfer Rs 500 to this personal UPI ID to reactivate it.,scam,scam,True,
+Your credit score can be improved instantly. Pay the service fee and share your PAN and bank login details.,scam,scam,True,
+"A payment of Rs 19,999 is being processed from your account. Call this number and provide the OTP to cancel it.",scam,scam,True,
+Your FASTag balance has been credited incorrectly. Scan the attached QR code and enter your PIN for reversal.,scam,legitimate,False,False Negative
+Your bank is offering a limited-time loan waiver. Pay the file charge to confirm your eligibility.,scam,scam,True,
+Your online order is cancelled and refund is ready. Open this link and enter your card details to collect it.,scam,scam,True,
+You have won an exclusive smartphone. Pay courier insurance charges to receive your gift.,scam,scam,True,
+Your UPI account needs reactivation. Send a screenshot of your UPI app and your PIN to our support agent.,scam,scam,True,
+A government officer will verify your subsidy. Share the OTP received on your registered mobile number.,scam,scam,True,
+Your demat account will be suspended today. Click this link and enter your trading password to prevent closure.,scam,scam,True,
+Your bank account has received a suspicious credit. Transfer the amount to this safe account for verification.,scam,scam,True,
+SBI: Your account statement for the month is available in the official YONO app.,legitimate,legitimate,True,
+"Your UPI payment of Rs 850 to the merchant was successful. If you did not make this payment, contact your bank using its official app.",legitimate,legitimate,True,
+"Your electricity bill payment of Rs 1,240 was received. The receipt is available on the electricity board's official website.",legitimate,legitimate,True,
+Your Aadhaar update appointment is booked. Please carry the required original documents to the enrolment centre.,legitimate,legitimate,True,
+"Your debit card ending 4821 was used for a purchase of Rs 760. If this was not you, block the card through your bank's official app.",legitimate,legitimate,True,
+Your FASTag recharge of Rs 500 was successful. Your updated balance is available in the issuer's app.,legitimate,legitimate,True,
+Your parcel has been shipped. Track the delivery using the order details in the shopping app where you placed the order.,legitimate,legitimate,True,
+Your train ticket from Pune to Mumbai is confirmed. Your booking details are available in the railway booking app.,legitimate,legitimate,True,
+Your salary for December has been credited to your registered bank account.,legitimate,scam,False,False Positive
+Your income tax return has been successfully e-verified. Check the official income tax portal for status updates.,legitimate,legitimate,True,
+Your mobile recharge of Rs 299 was successful. The plan validity is shown in your telecom provider's app.,legitimate,legitimate,True,
+"Your bank will never ask you to share your OTP, PIN or CVV over a call or message.",legitimate,legitimate,True,
+Your credit card bill payment was successful. The updated outstanding amount will appear in your card account.,legitimate,scam,False,False Positive
+"Your loan EMI of Rs 6,500 is due on the 5th of next month. Please check your lender's official app for details.",legitimate,legitimate,True,
+Your mutual fund purchase has been processed. Units will be reflected in your investment account after processing.,legitimate,scam,False,False Positive
+"Your UPI PIN was changed successfully. If you did not make this change, contact your bank through an official channel.",legitimate,legitimate,True,
+Your LPG cylinder booking is confirmed. The delivery status is available through your gas provider's official service.,legitimate,legitimate,True,
+Your broadband bill is ready. View the amount and pay through the provider's official app or website.,legitimate,legitimate,True,
+Your debit card replacement request has been registered. The bank will send an update through its official communication channels.,legitimate,scam,False,False Positive
+Your fixed deposit interest has been credited to your linked savings account.,legitimate,scam,False,False Positive
+"Your NEFT transfer of Rs 12,000 has been completed successfully. Please check your account statement.",legitimate,scam,False,False Positive
+"Your UPI transaction could not be completed. If the amount was debited, check the transaction status in your bank app.",legitimate,legitimate,True,
+Your bank branch will remain closed on the notified public holiday. Digital banking services remain available.,legitimate,scam,False,False Positive
+Your KYC details were updated successfully at the bank branch. No action is required at this time.,legitimate,scam,False,False Positive
+Your PAN application has been received. You can check its status on the official service portal.,legitimate,legitimate,True,
+Your electricity bill for January is available. Please verify the consumer number before making payment.,legitimate,scam,False,False Positive
+Your order has been delivered. Thank you for shopping with us.,legitimate,legitimate,True,
+Your refund of Rs 499 has been initiated to the original payment method. Check the order page for status.,legitimate,scam,False,False Positive
+"Your ATM cash withdrawal of Rs 2,000 was successful. Your available balance is shown in your bank app.",legitimate,legitimate,True,
+Your bank has scheduled system maintenance. Some digital services may be temporarily unavailable.,legitimate,scam,False,False Positive
+Your credit card statement is generated. The payment due date and amount are available in the official card app.,legitimate,legitimate,True,
+Your UPI app has been updated. Review the new features in the app's update notes.,legitimate,legitimate,True,
+Your recurring deposit instalment was debited successfully from your savings account.,legitimate,legitimate,True,
+Your pension contribution receipt is available in your account on the official portal.,legitimate,legitimate,True,
+Your vehicle insurance policy renewal is due next month. Review the policy details with your insurer.,legitimate,legitimate,True,
+Your FASTag low-balance alert is enabled. Recharge through the issuer's official app when required.,legitimate,legitimate,True,
+Your bank has registered your complaint. The reference number is available in the complaint status section.,legitimate,legitimate,True,
+Your mobile number was updated at the branch after identity verification.,legitimate,scam,False,False Positive
+"Your payment of Rs 2,300 to the college fee account was successful. Save the receipt for your records.",legitimate,scam,False,False Positive
+Your health insurance premium receipt is available in the insurer's customer portal.,legitimate,scam,False,False Positive
+Your demat account holding statement for the quarter is available from your depository participant.,legitimate,legitimate,True,
+"Your online banking login was successful. If you do not recognise this activity, contact the bank through its official website.",legitimate,scam,False,False Positive
+Your cheque has been deposited for clearing. The status will update after bank processing.,legitimate,scam,False,False Positive
+Your gas bill payment was successful. Thank you for using the online payment service.,legitimate,legitimate,True,
+Your bank has sent a reminder that your debit card will expire next month. Visit a branch or use the official app for renewal instructions.,legitimate,legitimate,True,
+Your UPI autopay mandate for the approved subscription is scheduled for tomorrow. Manage mandates in your UPI app.,legitimate,legitimate,True,
+Your railway ticket cancellation request has been processed. Refund status is available in your booking history.,legitimate,legitimate,True,
+Your tax payment challan has been generated. Download the receipt from the official tax portal.,legitimate,scam,False,False Positive
+Your account nominee details were updated successfully at the branch.,legitimate,scam,False,False Positive
+Your bank statement shows a debit card annual fee. Contact the bank through the number printed on your card if you need clarification.,legitimate,scam,False,False Positive

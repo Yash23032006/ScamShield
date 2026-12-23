@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScamShield | Message Scam Scanner</title>
+    <link rel="icon" type="image/svg+xml" href="/frontend/assets/images/favicon.svg">
+    <link rel="stylesheet" href="/frontend/assets/css/dashboard.css">
+</head>
+
+<body data-page="message-scanner">
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <span class="brand-shield">🛡️</span>
+            <div>
+                <h2>ScamShield</h2>
+                <small>FINTECH SECURITY</small>
+            </div>
+        </div>
+
+        <div class="nav-label">WORKSPACE</div>
+
+        <a class="nav-link" href="/frontend/dashboard.html">▦ &nbsp; Overview</a>
+        <a class="nav-link" href="/frontend/url-scanner.html">🔗 &nbsp; URL Scanner</a>
+        <a class="nav-link active" href="/frontend/message-scanner.html">💬 &nbsp; Message Scanner</a>
+        <a class="nav-link" href="/frontend/qr-scanner.html">📷 &nbsp; QR Scanner</a>
+        <a class="nav-link" href="/frontend/transaction-scanner.html">
+    💳 &nbsp; Transaction Analysis
+</a>
+
+        <div class="sidebar-bottom">
+            <div class="secure-status">
+                <span class="online-dot"></span> System Online
+            </div>
+            <button id="logout-btn" class="logout-btn">↪ &nbsp; Logout</button>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">FINANCIAL SECURITY / MESSAGE ANALYSIS</p>
+                <h1>Message Scam Scanner</h1>
+                <p class="subtitle">
+                    Detect suspicious SMS messages and potential financial scams using machine learning.
+                </p>
+            </div>
+
+            <div class="topbar-status">
+                <span class="online-dot"></span> Protected Session
+            </div>
+        </header>
+
+        <section class="panel message-scanner-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>💬 Analyze Suspicious Message</h2>
+                    <p>Paste an SMS, WhatsApp message, or suspicious text for analysis.</p>
+                </div>
+            </div>
+
+            <form id="message-scan-form">
+
+                <label for="message-input">Message Content</label>
+
+                <textarea
+                    id="message-input"
+                    name="message"
+                    maxlength="5000"
+                    minlength="1"
+                    placeholder="Example: Your bank account will be blocked. Share your OTP immediately to avoid suspension."
+                    required
+                ></textarea>
+
+                <div class="message-input-footer">
+                    <span id="message-character-count">0 / 5000 characters</span>
+
+                    <button type="submit" id="message-scan-btn">
+                        Analyze Message
+                    </button>
+                </div>
+
+            </form>
+
+            <div id="message-scan-status" class="url-scan-message hidden" role="status"></div>
+
+        </section>
+
+        <section id="message-result" class="panel message-scanner-panel hidden" aria-live="polite">
+
+            <div class="panel-heading">
+                <div>
+                    <h2>Analysis Result</h2>
+                    <p>Machine learning assessment of the submitted message.</p>
+                </div>
+            </div>
+
+            <div class="url-result-score">
+                <div>
+                    <span>Risk Score</span>
+                    <h3><span id="message-risk-score">—</span><small>/100</small></h3>
+                </div>
+
+                <div>
+                    <span>Risk Level</span>
+                    <strong id="message-risk-level">—</strong>
+                </div>
+            </div>
+
+            <div class="result-detail">
+                <h4>ML Prediction</h4>
+                <p id="message-prediction">—</p>
+            </div>
+
+            <div class="result-detail">
+                <h4>Analyzed Message</h4>
+                <p id="message-analyzed-content">—</p>
+            </div>
+
+            <div class="result-detail">
+                <h4>Detection Explanation</h4>
+                <p id="message-explanation">—</p>
+            </div>
+
+            <div class="result-detail">
+                <h4>Safety Recommendation</h4>
+                <p id="message-recommendation">
+                    Do not share OTPs, PINs or passwords. Verify suspicious requests independently.
+                </p>
+            </div>
+            <div class="result-item">
+                <strong>Scam Category:</strong>
+                <span id="message-scam-type">-</span>
+            </div>
+
+        <div class="result-item">
+            <strong>Model Confidence:</strong>
+    <span id="message-confidence">-</span>
+</div>
+
+<div class="result-item">
+    <strong>Detection Indicators:</strong>
+    <ul id="message-scam-indicators">
+        <li>Indicators will appear here.</li>
+    </ul>
+</div>
+        </section>
+
+        <footer class="page-footer">
+            ScamShield Financial Scam Prevention Assistant
+            <span>ML predictions are indicative assessments, not guarantees.</span>
+        </footer>
+
+    </main>
+</div>
+
+<script src="/frontend/assets/js/navigation.js"></script>
+<script src="/frontend/assets/js/scan-result-store.js"></script>
+<script src="/frontend/assets/js/message-scanner.js"></script>
+
+</body>
+</html>

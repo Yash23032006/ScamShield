@@ -1,0 +1,26 @@
+
+message,label
+"Congratulations! You have won a prize. Pay a processing fee to claim it.",scam
+"Your bank account will be blocked today. Verify your KYC immediately using this link.",scam
+"Your ATM card will expire. Share your details to renew it now.",scam
+"Urgent! Your account has suspicious activity. Send your OTP to verify.",scam
+"Earn guaranteed high returns every week. Invest immediately.",scam
+"Your electricity connection will be disconnected. Pay now using this link.",scam
+"Your parcel is on hold. Pay a small fee to release it.",scam
+"Your bank KYC is incomplete. Click this link to avoid account suspension.",scam
+"Congratulations! You have been selected for a free gift. Claim now.",scam
+"Your UPI account is blocked. Share your PIN to reactivate it.",scam
+"Your refund is pending. Enter your banking details to receive it.",scam
+"Act now! Double your money with our guaranteed investment plan.",scam
+"Your monthly mobile recharge is successful. Thank you for using our service.",legitimate
+"Your electricity bill payment was successful. Thank you.",legitimate
+"Your bank account received a deposit. Please check your account statement.",legitimate
+"Your appointment is scheduled for tomorrow at 10 AM.",legitimate
+"Your order has been shipped and is expected to arrive soon.",legitimate
+"Your monthly statement is now available in your banking application.",legitimate
+"Your password was successfully changed. Contact support if this was not you.",legitimate
+"Your payment of 500 rupees was successful.",legitimate
+"Your library book is due for return next Monday.",legitimate
+"Your train ticket booking is confirmed. Have a safe journey.",legitimate
+"Your salary has been credited to your registered bank account.",legitimate
+"Your subscription renewal was successful. Thank you.",legitimate

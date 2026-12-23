@@ -1,0 +1,9 @@
+model,threshold,accuracy,precision,recall,f1_score,TN,FP,FN,TP
+Existing candidate,0.5,63.0,58.02,94.0,71.76,16,34,3,47
+Existing candidate,0.6,72.0,65.28,94.0,77.05,25,25,3,47
+Existing candidate,0.65,75.0,68.66,92.0,78.63,29,21,4,46
+Existing candidate,0.7,78.0,75.0,84.0,79.25,36,14,8,42
+No-stopwords,0.5,77.0,69.01,98.0,80.99,28,22,1,49
+No-stopwords,0.6,84.0,77.42,96.0,85.71,36,14,2,48
+No-stopwords,0.65,85.0,79.66,94.0,86.24,38,12,3,47
+No-stopwords,0.7,89.0,86.79,92.0,89.32,43,7,4,46

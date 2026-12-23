@@ -1,0 +1,42 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.vercel/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Temporary uploads
+uploads/*
+!uploads/.gitkeep
+
+# Tests and generated files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+
+# Backup files
+*.backup
+*.bak
+*.old
+*-backup*
+*_backup*
