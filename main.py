@@ -6,6 +6,7 @@ from backend.core.rate_limit import limiter
 from contextlib import asynccontextmanager
 from pathlib import Path
 from fastapi import FastAPI
+from fastapi.responses import RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from backend.core.config import settings
 from backend.database.connection import Base, engine
@@ -73,12 +74,10 @@ app.include_router(multilingual_review_router, prefix="/api")
 
 @app.get("/")
 def home():
-    return {
-        "message": "Welcome to FT-02 Financial Scam Prevention Assistant",
-        "status": "running",
-        "version": "1.0.0"
-    }
-
+    return RedirectResponse(
+        url="/frontend/index.html",
+        status_code=307
+    )
 # Serve frontend files at /frontend/
 app.mount(
     "/frontend",
